@@ -6,6 +6,19 @@ export { SftpError, statusForError, statusForSystemError } from './errors'
 export { formatLongname, LocalFileSystem } from './filesystem/local'
 export { normalizeVirtualPath, virtualBasename, virtualDirname } from './filesystem/paths'
 export {
+  createZavScanner,
+  DEFAULT_MAX_STAGE_AGE_MS,
+  DEFAULT_STAGE_PREFIX,
+  scanningFileSystem,
+} from './filesystem/scanning'
+export type {
+  ScanningFileSystem,
+  ScanningFileSystemOptions,
+  ScanVerdict,
+  UploadScanner,
+  ZavEngineLike,
+} from './filesystem/scanning'
+export {
   encodeOpenSshPrivateKey,
   formatPublicKey,
   generateHostKey,
