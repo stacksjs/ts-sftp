@@ -1,3 +1,23 @@
+[Compare changes](https://github.com/stacksjs/ts-sftp/compare/v0.1.3...v0.1.4)
+
+## ✨ Features
+
+- **filesystem**: add scanningFileSystem with staged uploads ([6cfb684](https://github.com/stacksjs/ts-sftp/commit/6cfb684)) _(by Chris <chrisbreuer93@gmail.com>)_ ([#22](https://github.com/stacksjs/ts-sftp/issues/22))
+
+## 💚 Continuous Integration
+
+- name the Pantry publish token PANTRY_TOKEN ([154363c](https://github.com/stacksjs/ts-sftp/commit/154363c)) _(by Chris <chrisbreuer93@gmail.com>)_
+
+## 🔧 Chores
+
+- release v0.1.4 ([d5ab41a](https://github.com/stacksjs/ts-sftp/commit/d5ab41a)) _(by Chris <chrisbreuer93@gmail.com>)_
+- run bun-git-hooks and @stacksjs/logsmith, not the unrelated npm 'git-hooks' and 'logsmith' ([cf25b3d](https://github.com/stacksjs/ts-sftp/commit/cf25b3d)) _(by Chris <chrisbreuer93@gmail.com>)_
+- release through @stacksjs/bumpx, not the unrelated npm 'bumpx' ([66ea7bb](https://github.com/stacksjs/ts-sftp/commit/66ea7bb)) _(by Chris <chrisbreuer93@gmail.com>)_
+
+## Contributors
+
+- _Chris <chrisbreuer93@gmail.com>_
+
 [Compare changes](https://github.com/stacksjs/ts-sftp/compare/v0.1.2...v0.1.3)
 
 ## ✨ Features
